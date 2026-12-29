@@ -1,0 +1,722 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+    <meta name="theme-color" content="#09090d">
+    <meta name="description" content="Independent creative studio creating digital products, brand identities and interactive web experiences.">
+
+    <title>FYNIX DIGITAL — Creative Studio</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FYNIX DIGITAL — Creative Studio">
+  <meta property="og:description" content="Independent creative studio creating digital products, brand identities and interactive web experiences.">
+  <meta name="twitter:card" content="summary">
+
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./script.js"></script>
+    <script type="module" src="./viewer.js"></script>
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+
+    <div class="custom-cursor" aria-hidden="true">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- THREE.JS SCENE -->
+
+    <div id="world-canvas" aria-hidden="true"></div>
+
+    <!-- SCROLL PROGRESS -->
+
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- HEADER -->
+
+    <header class="header" id="header">
+
+        <a href="#home" class="logo" aria-label="Fynix Digital home">
+            <span class="logo-symbol" aria-hidden="true">✳</span>
+
+            <span class="logo-text">
+                FYNIX<span>.</span>
+            </span>
+        </a>
+
+        <nav class="navigation" id="navigation">
+            <a href="#work">Work</a>
+            <a href="#about">Studio</a>
+            <a href="#services">Services</a>
+            <a href="#approach">Approach</a>
+            <a href="#philosophy">Philosophy</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="header-contact" data-contact>
+            Let's talk <span aria-hidden="true">↗</span>
+        </button>
+
+        <button class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-controls="navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow reveal">
+                    Independent creative studio
+                </p>
+
+                <h1 class="hero-title reveal"
+    aria-label="FYNIX DIGITAL">
+
+    <span class="hero-line hero-line-first"
+          aria-hidden="true"><span class="hero-letter" style="--i: 0">F</span><span class="hero-letter" style="--i: 1">Y</span><span class="hero-letter" style="--i: 2">N</span><span class="hero-letter" style="--i: 3">I</span><span class="hero-letter" style="--i: 4">X</span></span>
+
+    <span class="hero-line hero-line-second"
+          aria-hidden="true"><span class="hero-letter" style="--i: 5">D</span><span class="hero-letter" style="--i: 6">I</span><span class="hero-letter" style="--i: 7">G</span><span class="hero-letter" style="--i: 8">I</span><span class="hero-letter" style="--i: 9">T</span><span class="hero-letter" style="--i: 10">A</span><span class="hero-letter" style="--i: 11">L</span><span class="hero-letter accent" style="--i: 12">.</span></span>
+
+</h1>
+
+                <div class="hero-description reveal">
+                    <p>
+                        We build digital experiences
+                        beyond the ordinary.
+                    </p>
+
+                    <a href="#work" class="text-link">
+                        Explore our work
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <a href="#work" class="scroll-indicator">
+                <span>Scroll to discover</span>
+                <span class="scroll-arrow" aria-hidden="true">↓</span>
+            </a>
+
+        </section>
+
+        <!-- PROJECTS -->
+
+        <section class="section work-section" id="work">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">Portfolio</p>
+
+                <h2>
+                    Creative
+                    <span>directions.</span>
+                </h2>
+            </div>
+
+            
+<div class="projects-grid">
+
+    <!-- PROJECT: RAZRYAD -->
+
+    <article class="project-card reveal">
+
+        <div class="project-art razryad-preview">
+
+            <img class="portfolio-product"
+                 src="./projects/razryad/images/berry.webp"
+                 alt="РАЗРЯД Original" loading="lazy" decoding="async">
+
+            <span class="razryad-wordmark">
+                РАЗРЯД
+            </span>
+
+        </div>
+
+        <div class="project-info">
+
+            <div>
+                <h3>РАЗРЯД</h3>
+
+                <p>
+                    Product website / 3D experience
+                </p>
+                <a class="project-case-link" href="./projects/case-studies/index.html?project=razryad">Read case study ↗</a>
+            </div>
+
+            <button class="project-open"
+                    data-project="razryad">
+
+                View project
+                <span>↗</span>
+
+            </button>
+
+        </div>
+
+    </article>
+
+    <!-- PROJECT: ICEBUKS -->
+
+    <article class="project-card reveal">
+
+        <div class="project-art icebuks-preview">
+
+    <div class="icebuks-orbit"></div>
+
+    <img class="portfolio-product"
+         src="./projects/icebuks/images/studio-hero-latte.webp"
+         alt="ICEBUCKS Ice Latte" loading="lazy" decoding="async">
+
+    <span class="icebuks-wordmark">
+        ICEBUCKS
+    </span>
+
+</div>
+
+        <div class="project-info">
+
+            <div>
+                <h3>iceBuks Coffee</h3>
+
+                <p>
+                    Branding / Digital experience
+                </p>
+                <a class="project-case-link" href="./projects/case-studies/index.html?project=icebuks">Read case study ↗</a>
+            </div>
+
+          <button class="project-open"
+        data-project="icebuks">
+
+    View project <span>↗</span>
+
+</button>  
+
+        </div>
+
+    </article>
+
+<!-- PROJECT: FYNIX IDENTITY -->
+
+<article class="project-card reveal">
+
+    <div class="project-art project-art-one">
+
+        <div class="project-shape shape-one"
+             aria-hidden="true"></div>
+
+        <div class="project-shape shape-two"
+             aria-hidden="true"></div>
+
+        <span class="project-wordmark">
+            FYNIX.
+        </span>
+
+        <span class="project-category">
+            Studio identity
+        </span>
+
+    </div>
+
+    <div class="project-info">
+        <div>
+            <h3>FYNIX Identity</h3>
+
+            <p>Brand direction / Studio concept</p>
+        </div>
+    </div>
+
+</article>
+
+                <article class="project-card reveal">
+
+                    <div class="project-art project-art-two">
+
+                        <div class="project-orb"></div>
+
+                        <span class="project-wordmark">
+                            Beyond.
+                        </span>
+
+                        <span class="project-category">
+                            Interactive experience
+                        </span>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>Beyond Reality</h3>
+                            <p>Motion / Experimental concept</p>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+
+        <section class="section about-section" id="about">
+
+            <div class="about-grid">
+
+                <div class="about-heading reveal">
+
+                    <p class="eyebrow">About the studio</p>
+
+                    <h2>
+                        Built to
+                        <span>stand out.</span>
+                    </h2>
+
+                </div>
+
+                <div class="about-content reveal">
+
+                    <p class="about-lead">
+                        Creativity without limitations.
+                    </p>
+
+                    <p>
+                        FYNIX DIGITAL brings together design,
+                        technology and imagination to create
+                        expressive digital products and
+                        immersive interactive experiences.
+                    </p>
+
+                    <p>
+                        From the first idea to the final detail,
+                        we explore how visual identity, motion
+                        and technology can work together.
+                    </p>
+
+                    <a href="#services" class="text-link">
+                        Discover our services
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICES -->
+
+        <section class="section services-section" id="services">
+
+            <div class="section-heading reveal">
+
+                <p class="eyebrow">Our expertise</p>
+
+                <h2>
+                    What we
+                    <span>create.</span>
+                </h2>
+
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card reveal">
+
+                    <div class="service-visual visual-marketplace">
+                        <div class="visual-product"></div>
+                    </div>
+
+                    <div class="service-content">
+
+                        <h3>Marketplace Design</h3>
+
+                        <p>
+                            Product visuals, presentation cards
+                            and compelling commercial design.
+                        </p>
+
+                        <button class="service-button"
+                                data-service="marketplace">
+                            Explore service
+                            <span aria-hidden="true">↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card reveal">
+
+                    <div class="service-visual visual-gaming">
+                        <div class="visual-game"></div>
+                    </div>
+
+                    <div class="service-content">
+
+                        <h3>Gaming Visuals</h3>
+
+                        <p>
+                            Distinctive artwork, game identities,
+                            promotional graphics and interfaces.
+                        </p>
+
+                        <button class="service-button"
+                                data-service="gaming">
+                            Explore service
+                            <span aria-hidden="true">↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card reveal">
+
+                    <div class="service-visual visual-roblox">
+                        <div class="visual-world"></div>
+                    </div>
+
+                    <div class="service-content">
+
+                        <h3>Roblox Development</h3>
+
+                        <p>
+                            Interactive worlds, gameplay mechanics,
+                            environments and original experiences.
+                        </p>
+
+                        <button class="service-button"
+                                data-service="roblox">
+                            Explore service
+                            <span aria-hidden="true">↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card reveal">
+
+                    <div class="service-visual visual-web">
+                        <div class="visual-interface"></div>
+                    </div>
+
+                    <div class="service-content">
+
+                        <h3>Web Experiences</h3>
+
+                        <p>
+                            Modern websites with strong identities,
+                            immersive animation and 3D graphics.
+                        </p>
+
+                        <button class="service-button"
+                                data-service="web">
+                            Explore service
+                            <span aria-hidden="true">↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- OUR APPROACH -->
+
+        <section class="section approach-section" id="approach">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">Our approach</p>
+                <h2>From idea <span>to impact.</span></h2>
+                <p class="approach-intro">
+                    We connect clear goals, thoughtful design and careful development
+                    to make each digital experience feel complete.
+                </p>
+            </div>
+
+            <div class="approach-grid">
+                <article class="approach-step reveal">
+                    <span class="approach-number">01</span>
+                    <h3>Understand</h3>
+                    <p>We clarify the purpose, audience and needs behind the project.</p>
+                </article>
+                <article class="approach-step reveal">
+                    <span class="approach-number">02</span>
+                    <h3>Shape</h3>
+                    <p>We define the visual direction and the experience people will use.</p>
+                </article>
+                <article class="approach-step reveal">
+                    <span class="approach-number">03</span>
+                    <h3>Build</h3>
+                    <p>We bring the idea to life, then refine the details and interactions.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- STUDIO PHILOSOPHY -->
+
+        <section class="section philosophy-section" id="philosophy">
+            <div class="philosophy-layout">
+                <div class="philosophy-heading reveal">
+                    <p class="eyebrow">Studio philosophy</p>
+                    <h2>Make it <span>matter.</span></h2>
+                </div>
+                <div class="philosophy-copy reveal">
+                    <p class="philosophy-lead">
+                        A strong digital experience should feel clear, distinctive and considered.
+                    </p>
+                    <p>
+                        We give every idea a visual language of its own, use motion with intention,
+                        and care for the small details that make the whole experience feel right.
+                    </p>
+                    <a href="#work" class="text-link">
+                        See the work in practice
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+            <div class="philosophy-principles">
+                <p class="reveal">Clarity in every decision</p>
+                <p class="reveal">Character in every detail</p>
+                <p class="reveal">Technology with a purpose</p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-content reveal">
+
+                <p class="eyebrow">Have a project in mind?</p>
+
+                <h2>
+                    Let's create
+                    <span>something.</span>
+                </h2>
+
+                <p class="contact-description">
+                    Every great experience begins with an idea.
+                </p>
+
+                <button class="primary-button" data-contact>
+                    Start a project
+                    <span aria-hidden="true">↗</span>
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home" class="footer-logo">
+            FYNIX DIGITAL<span>.</span>
+        </a>
+
+        <p>© 2026 FYNIX DIGITAL</p>
+
+        <a href="#home" class="back-to-top">
+            Back to top ↑
+        </a>
+
+    </footer>
+
+    <!-- SERVICE MODAL -->
+
+    <dialog class="modal" id="service-modal"
+            aria-labelledby="modal-service-title">
+
+        <div class="modal-inner">
+
+            <button class="modal-close"
+                    data-close
+                    aria-label="Close service window">
+                ×
+            </button>
+
+            <p class="eyebrow">FYNIX DIGITAL — Services</p>
+
+            <h2 id="modal-service-title"></h2>
+
+            <p id="modal-service-description"></p>
+
+            <ul id="modal-service-features"></ul>
+
+            <button class="primary-button" data-contact>
+                Discuss your project ↗
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <!-- CONTACT MODAL -->
+
+    <dialog class="modal" id="contact-modal"
+            aria-labelledby="contact-modal-title">
+
+        <div class="modal-inner">
+
+            <button class="modal-close"
+                    data-close
+                    aria-label="Close contact window">
+                ×
+            </button>
+
+            <p class="eyebrow">FYNIX DIGITAL — Contact</p>
+
+            <h2 id="contact-modal-title">Let's talk.</h2>
+
+            <p>
+                Tell us a little about your project.
+            </p>
+
+            <form id="project-form">
+
+                <label for="project-name">Your name</label>
+
+                <input type="text"
+                       id="project-name"
+                       name="name"
+                       placeholder="Your name"
+                       required>
+
+                <label for="project-email">Email</label>
+
+                <input type="email"
+                       id="project-email"
+                       name="email"
+                       placeholder="Your email address"
+                       required>
+
+                <label for="project-service">What do you need?</label>
+                <select id="project-service" name="service" required>
+                    <option value="" selected disabled>Select a service</option>
+                    <option value="Marketplace Design">Marketplace Design</option>
+                    <option value="Gaming Visuals">Gaming Visuals</option>
+                    <option value="Roblox Development">Roblox Development</option>
+                    <option value="Web Experiences">Web Experiences</option>
+                    <option value="Other">Other</option>
+                </select>
+                <label for="project-message">Project details</label>
+
+                <textarea id="project-message"
+                          name="message"
+                          rows="5"
+                          placeholder="Describe your idea..."
+                          maxlength="2000"
+                          required></textarea>
+
+                <div class="form-trap" aria-hidden="true">
+                    <label for="project-company">Leave this field empty</label>
+                    <input id="project-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Prepare project brief ↗
+                </button>
+
+                <p id="form-status" role="status"></p>
+
+            </form>
+
+        </div>
+
+    </dialog>
+
+<!-- FYNIX — PROJECT VIEWER -->
+
+<dialog class="project-modal"
+        id="project-viewer"
+        aria-labelledby="viewer-title">
+
+    <div class="viewer-toolbar">
+
+        <div class="viewer-brand">
+
+            <span class="viewer-symbol" aria-hidden="true">✳</span>
+
+            <div>
+                <span class="viewer-label">
+                    FYNIX DIGITAL / PORTFOLIO
+                </span>
+
+                <h3 id="viewer-title">
+                    Project
+                </h3>
+            </div>
+
+        </div>
+
+        <div class="viewer-controls">
+
+            <button id="viewer-expand"
+                    class="viewer-control"
+                    aria-label="Expand project window"
+                    aria-pressed="false"
+                    title="Expand">
+
+                <span>⛶</span>
+
+            </button>
+
+            <button id="viewer-close"
+                    class="viewer-control viewer-close"
+                    aria-label="Close project window"
+                    title="Close">
+
+                <span>×</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="viewer-content">
+
+        <div class="viewer-loading" id="viewer-loading" role="status" aria-live="polite">
+            <span class="viewer-spinner" aria-hidden="true"></span>
+            <span>Loading project…</span>
+        </div>
+
+        <iframe id="project-frame"
+                title="Project preview"
+                src="about:blank"
+                allow="fullscreen"
+                allowfullscreen>
+
+        </iframe>
+
+    </div>
+
+</dialog>
+
+</body>
+</html>
+
